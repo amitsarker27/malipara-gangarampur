@@ -37,13 +37,14 @@ h1, h2, h3 { line-height: 1.4; color: var(--maroon-dark); margin: 0 0 .5rem; }
 /* ===== হিরো ===== */
 .hero { background: linear-gradient(135deg, var(--maroon-dark), var(--maroon)); color: var(--ivory); padding: 4rem 0; }
 .hero-inner { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.5rem; align-items: center; }
-.hero h1 { color: var(--ivory); font-size: 2.6rem; margin-bottom: 1rem; }
+.hero h1, .page-banner h1 { color: var(--ivory); }
+.hero h1 { font-size: 2.6rem; margin-bottom: 1rem; }
 .hero .tagline { color: var(--saffron); font-size: 1.3rem; font-weight: 700; }
 .hero img { border-radius: 24px; border: 4px solid var(--gold); box-shadow: 0 12px 30px rgba(0,0,0,.35); }
 .button-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
 .border-strip { height: 12px; background: repeating-linear-gradient(90deg, var(--saffron) 0 18px, var(--maroon-dark) 18px 24px, var(--gold) 24px 30px, var(--maroon-dark) 30px 36px); }
 .page-banner { background: linear-gradient(135deg, var(--maroon-dark), var(--maroon)); color: var(--ivory); text-align: center; padding: 3rem 0; }
-.page-banner h1 { color: var(--ivory); font-size: 2.2rem; }
+.page-banner h1 { font-size: 2.2rem; }
 .page-banner p { max-width: 680px; margin: 0 auto; color: var(--cream); }
 
 /* ===== কার্ড ও গ্রিড ===== */
