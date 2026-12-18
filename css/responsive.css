@@ -1,0 +1,19 @@
+/* ===== ছোট স্ক্রিনের (ট্যাবলেট ও মোবাইল) জন্য নিয়ম ===== */
+@media (max-width: 900px) {
+  .hero-inner, .two-column, .festival-head, .footer-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.1rem; }
+  .menu-button { display: block; }
+  .main-nav { display: none; position: absolute; top: 67px; left: 0; right: 0; background: var(--maroon-dark); flex-direction: column; padding: .8rem 4%; border-bottom: 3px solid var(--saffron); }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: .7rem; font-size: 1.05rem; }
+}
+@media (max-width: 560px) {
+  .section { padding: 2.5rem 0; }
+  .hero { padding: 2.5rem 0; }
+  .hero h1 { font-size: 1.8rem; }
+  .page-banner h1 { font-size: 1.7rem; }
+  .field { width: 100%; }
+  .photo-grid { grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .profile-grid { grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .lightbox button { width: 38px; height: 38px; }
+}
