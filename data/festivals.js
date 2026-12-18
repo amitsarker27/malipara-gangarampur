@@ -9,7 +9,7 @@ window.festivals = [
   {
     id: "durga-puja",
     title: "দুর্গাপূজা",
-    image: "assets/images/festivals/durga-puja.svg",
+    image: "assets/images/20261019_161901.jpg",
     shortDescription: "মা দুর্গার আরাধনায় গ্রামের সকলে ভক্তি, আনন্দ ও মিলনে এক হন।",
     latestYear: "২০২৬",
     date: "তারিখ এখানে লিখুন (নমুনা)",
